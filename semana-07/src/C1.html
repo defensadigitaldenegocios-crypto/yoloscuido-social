@@ -1,0 +1,26 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../plantillas/base.css"><link rel="stylesheet" href="../../plantillas/cuenta.css">
+<style>
+.slide{background:radial-gradient(90% 70% at 70% 30%,var(--night-2) 0%,var(--night) 70%);color:var(--snow)}
+.pre{position:absolute;left:72px;top:250px;font-family:'Bricolage';font-weight:800;font-size:60px;letter-spacing:-1.5px;line-height:1.02;color:var(--snow);width:620px}
+.pre em{font-style:normal;color:var(--gold)}
+.big{position:absolute;left:40px;top:370px;font-size:760px;color:var(--gold);text-shadow:0 24px 70px rgba(255,201,77,.3)}
+.post{position:absolute;left:72px;top:960px;width:600px;font-family:'Bricolage';font-weight:800;font-size:104px;letter-spacing:-2.5px;line-height:.96}
+.post em{font-style:normal;color:var(--pink)}
+.note{position:absolute;left:80px;top:1190px;font-size:54px;color:var(--gold);transform:rotate(-3deg)}
+.sticker{position:absolute;left:420px;top:385px;width:220px;height:220px;border-radius:50%;background:var(--pink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(10deg);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.sticker b{font-family:'Bricolage';font-weight:800;font-size:76px;line-height:.9}
+.sticker span{font-weight:700;font-size:22px;line-height:1.1;margin-top:4px}
+.cutout{right:20px;bottom:0;height:1010px}
+</style></head><body><div class="slide">
+<svg class="lights" viewBox="0 0 1080 150"><path d="M-10 30 Q 270 130 540 40 T 1090 40" fill="none" stroke="#0B1029" stroke-width="4"/><g id="bulbs"></g></svg>
+<script>(function(){const g=document.getElementById("bulbs"),cols=["#FFC94D","#FF4FA3","#34C38F","#6FA8FF"];for(let i=0;i<14;i++){const t=i/13,x=-10+t*1100;let y;if(x<540){const u=(x+10)/550;y=(1-u)*(1-u)*30+2*(1-u)*u*130+u*u*40}else{const u=(x-540)/550;y=(1-u)*(1-u)*40+2*(1-u)*u*(-50)+u*u*40}const c=cols[i%4];g.innerHTML+=`<circle cx="${x}" cy="${y+22}" r="26" fill="${c}" opacity=".25"/><ellipse cx="${x}" cy="${y+22}" rx="11" ry="16" fill="${c}"/><rect x="${x-6}" y="${y+2}" width="12" height="8" rx="2" fill="#0B1029"/>`}})()</script>
+<div class="logo" style="position:absolute;left:72px;top:150px;color:var(--snow)">Yolos<span style="color:var(--gold)">Cuido</span></div>
+<div class="count" style="color:#AEB6DA;top:162px">1/4</div>
+<div class="pre">Del 16 al 24 de diciembre hay</div>
+<div class="big">9</div>
+<div class="sticker"><span>faltan</span><b>11</b><span>días para<br>la primera</span></div>
+<div class="post">noches de <em>posada.</em></div>
+<div class="note">¿cuántas vas a cuidar tú?</div>
+<img class="cutout" src="../../modelo-recorte/04-saludando.png" alt="">
+</div></body></html>

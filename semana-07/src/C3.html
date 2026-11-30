@@ -1,0 +1,24 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../plantillas/base.css"><link rel="stylesheet" href="../../plantillas/cuenta.css">
+<style>
+.slide{background:radial-gradient(90% 70% at 70% 30%,var(--night-2) 0%,var(--night) 70%);color:var(--snow)}
+.k{position:absolute;left:72px;top:240px;font-weight:700;font-size:27px;letter-spacing:3px;color:var(--pink)}
+h2{position:absolute;left:72px;top:285px;width:936px;font-size:86px;color:var(--snow)}
+h2 em{font-style:normal;color:var(--gold)}
+.list{position:absolute;left:72px;right:72px;top:420px;display:flex;flex-direction:column;gap:20px}
+.week .w{width:150px}
+.week .w span{font-size:40px;letter-spacing:-1px}
+.week b{display:block;font-family:'Bricolage';font-weight:800;font-size:40px;color:var(--snow);margin-bottom:6px}
+.week p{font-size:29px;line-height:1.3;color:#DCE1F5}
+.pay{position:absolute;left:72px;right:72px;top:1050px;background:var(--pink);border-radius:30px;padding:30px 36px;color:#fff}
+.pay b{display:block;font-family:'Bricolage';font-weight:800;font-size:38px;margin-bottom:8px}
+.pay p{font-size:29px;line-height:1.32;font-weight:500}
+.swipe{color:var(--snow);bottom:56px}
+</style></head><body><div class="slide">
+<svg class="lights" viewBox="0 0 1080 150"><path d="M-10 30 Q 270 130 540 40 T 1090 40" fill="none" stroke="#0B1029" stroke-width="4"/><g id="bulbs"></g></svg>
+<script>(function(){const g=document.getElementById("bulbs"),cols=["#FFC94D","#FF4FA3","#34C38F","#6FA8FF"];for(let i=0;i<14;i++){const t=i/13,x=-10+t*1100;let y;if(x<540){const u=(x+10)/550;y=(1-u)*(1-u)*30+2*(1-u)*u*130+u*u*40}else{const u=(x-540)/550;y=(1-u)*(1-u)*40+2*(1-u)*u*(-50)+u*u*40}const c=cols[i%4];g.innerHTML+=`<circle cx="${x}" cy="${y+22}" r="26" fill="${c}" opacity=".25"/><ellipse cx="${x}" cy="${y+22}" rx="11" ry="16" fill="${c}"/><rect x="${x-6}" y="${y+2}" width="12" height="8" rx="2" fill="#0B1029"/>`}})()</script>
+<div class="logo" style="position:absolute;left:72px;top:150px;color:var(--snow)">Yolos<span style="color:var(--gold)">Cuido</span></div>
+<div class="count" style="color:#AEB6DA;top:162px">3/4</div>
+<div class="k">GUÁRDALO</div><h2 class="display">Arma tus <em>9 noches</em></h2><div class="list"><div class="week"><div class="w"><small>POR</small><span>Horas</span></div><div><b>Una posada, unas horas</b><p>Para la familia que solo necesita la noche de su posada.</p></div></div><div class="week"><div class="w"><small>DÍAS</small><span>1·3·5</span></div><div><b>Varias noches seguidas</b><p>Servicios de 1, 3 o 5 días para quien te necesita más de una noche.</p></div></div><div class="week"><div class="w"><small>ACUERDO</small><span style="font-size:30px;white-space:nowrap">A medida</span></div><div><b>Acuerdo personalizado</b><p>Si una familia quiere varias de las 9 noches, lo arman a la medida.</p></div></div></div><div class="pay"><b>Y en las tres, lo mismo:</b><p>La familia paga con tarjeta antes del servicio, el pago queda apartado y, si cancela tarde, se le aplica un cargo.</p></div>
+<div class="swipe">Desliza <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+</div></body></html>

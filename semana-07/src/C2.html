@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../plantillas/base.css"><link rel="stylesheet" href="../../plantillas/cuenta.css">
+<style>
+.slide{background:radial-gradient(90% 70% at 70% 30%,var(--night-2) 0%,var(--night) 70%);color:var(--snow)}
+h2{position:absolute;left:72px;top:240px;width:936px;font-size:86px;color:var(--snow)}
+h2 em{font-style:normal;color:var(--gold)}
+.tiles{position:absolute;left:72px;right:72px;top:500px;display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.t{position:relative;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.16);border-radius:24px;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.t small{font-weight:700;font-size:22px;letter-spacing:2px;color:#AEB6DA;text-transform:uppercase}
+.t b{font-family:'Bricolage';font-weight:800;font-size:68px;line-height:1;color:var(--snow)}
+.t i{position:absolute;right:12px;top:8px;font-style:normal;font-weight:700;font-size:20px;color:var(--gold)}
+.t.hot{background:var(--pink);border-color:var(--pink);grid-column:span 2}
+.t.hot small{color:#fff}
+.t.hot:after{content:"Nochebuena";font-family:'Caveat';font-weight:700;font-size:38px;color:#fff;margin-top:2px}
+.t.hot{flex-direction:column}
+.t.hot i{color:#fff}
+.txt{position:absolute;left:72px;top:880px;width:936px;font-size:40px;line-height:1.32;font-weight:500;color:#DCE1F5}
+.txt b{color:var(--snow)}
+.swipe{left:72px;right:auto;bottom:70px;background:var(--gold);color:var(--night);padding:16px 30px;border-radius:999px}
+</style></head><body><div class="slide">
+<svg class="lights" viewBox="0 0 1080 150"><path d="M-10 30 Q 270 130 540 40 T 1090 40" fill="none" stroke="#0B1029" stroke-width="4"/><g id="bulbs"></g></svg>
+<script>(function(){const g=document.getElementById("bulbs"),cols=["#FFC94D","#FF4FA3","#34C38F","#6FA8FF"];for(let i=0;i<14;i++){const t=i/13,x=-10+t*1100;let y;if(x<540){const u=(x+10)/550;y=(1-u)*(1-u)*30+2*(1-u)*u*130+u*u*40}else{const u=(x-540)/550;y=(1-u)*(1-u)*40+2*(1-u)*u*(-50)+u*u*40}const c=cols[i%4];g.innerHTML+=`<circle cx="${x}" cy="${y+22}" r="26" fill="${c}" opacity=".25"/><ellipse cx="${x}" cy="${y+22}" rx="11" ry="16" fill="${c}"/><rect x="${x-6}" y="${y+2}" width="12" height="8" rx="2" fill="#0B1029"/>`}})()</script>
+<div class="logo" style="position:absolute;left:72px;top:150px;color:var(--snow)">Yolos<span style="color:var(--gold)">Cuido</span></div>
+<div class="count" style="color:#AEB6DA;top:162px">2/4</div>
+<h2 class="display">Y no todas te van a pedir <em>lo mismo.</em></h2>
+<div class="tiles"><div class="t"><small>mié</small><b>16</b><i>1</i></div><div class="t"><small>jue</small><b>17</b><i>2</i></div><div class="t"><small>vie</small><b>18</b><i>3</i></div><div class="t"><small>sáb</small><b>19</b><i>4</i></div><div class="t"><small>dom</small><b>20</b><i>5</i></div><div class="t"><small>lun</small><b>21</b><i>6</i></div><div class="t"><small>mar</small><b>22</b><i>7</i></div><div class="t"><small>mié</small><b>23</b><i>8</i></div><div class="t hot"><small>jue</small><b>24</b><i>9</i></div></div>
+<p class="txt">Una familia quiere solo unas horas para su posada. Otra necesita varias noches seguidas. Y el 24 es otra historia. <b>Si no lo acomodas antes, se te junta todo… o se te va.</b></p>
+<div class="swipe">Cómo acomodarlas <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+</div></body></html>

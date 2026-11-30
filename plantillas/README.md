@@ -17,9 +17,10 @@ Cada semana usa **3 formatos distintos** (uno por carrusel) y nunca repite el mi
 | **Captura de opinión** (opinion.css) | semana-05/src/A*.html | Post de la marca con opinión fuerte + hilo (horario real) + hechos | "Comenta SÍ o NO" |
 | **Test / Quiz** (quiz.css) | semana-06/src/A*.html | 3 preguntas A/B/C + resultados por mayoría (identidad) | "Comenta tu letra" + comparar con una amiga |
 | **Perfil anotado** (perfil.css) | semana-06/src/B*.html | Variante de Checklist: tarjeta de perfil revisada con pluma roja | "Total __/5" + guardar |
+| **Mito · Recibo** (recibo.css) | semana-07/src/A*.html | Variante de Mito: el mito es un ticket impreso con sello MITO, la realidad una tarjeta teal (temas de cobro/pago) | "Mándaselo a…" + número 1-4 |
 | **Pregunta abierta** (pregunta.css) | semana-06/src/C*.html | Tipografía gigante + barra de comentario; ejemplos posibles (no testimonios) | "Cuéntanos la tuya" / "yo también" |
 
-Variantes ya probadas: Este o este desde la mirada de la niñera eligiendo familia (semana-05/src/B*), Notas con gancho grande fuera de la nota + calendario de fechas (semana-05/src/C*).
+Variantes ya probadas: Chat de cancelación de último momento con hora gigante en portada (semana-07/src/B*), Cuenta regresiva con 9 noches en mosaico (semana-07/src/C*), Este o este desde la mirada de la niñera eligiendo familia (semana-05/src/B*), Notas con gancho grande fuera de la nota + calendario de fechas (semana-05/src/C*).
 
 ## Reglas visuales
 - 1080×1350. Todo pasa por base.css (fuentes locales en /fonts, colores en :root).
