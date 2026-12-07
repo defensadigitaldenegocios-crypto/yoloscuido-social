@@ -20,7 +20,7 @@ Cada semana usa **3 formatos distintos** (uno por carrusel) y nunca repite el mi
 | **Mito · Recibo** (recibo.css) | semana-07/src/A*.html | Variante de Mito: el mito es un ticket impreso con sello MITO, la realidad una tarjeta teal (temas de cobro/pago) | "Mándaselo a…" + número 1-4 |
 | **Pregunta abierta** (pregunta.css) | semana-06/src/C*.html | Tipografía gigante + barra de comentario; ejemplos posibles (no testimonios) | "Cuéntanos la tuya" / "yo también" |
 
-Variantes ya probadas: Chat de cancelación de último momento con hora gigante en portada (semana-07/src/B*), Cuenta regresiva con 9 noches en mosaico (semana-07/src/C*), Este o este desde la mirada de la niñera eligiendo familia (semana-05/src/B*), Notas con gancho grande fuera de la nota + calendario de fechas (semana-05/src/C*).
+Variantes ya probadas: Notas "Bolsa de posada" en rojo nochebuena con foquitos y casillas palomeadas (semana-08/src/A*), Antes/Después con dos tarjetas de perfil A/B y notificación (semana-08/src/B*), Editorial Guadalupe-Reyes azul manto/oro/rosa con barra de comentario (semana-08/src/C*), Chat de cancelación de último momento con hora gigante en portada (semana-07/src/B*), Cuenta regresiva con 9 noches en mosaico (semana-07/src/C*), Este o este desde la mirada de la niñera eligiendo familia (semana-05/src/B*), Notas con gancho grande fuera de la nota + calendario de fechas (semana-05/src/C*).
 
 ## Reglas visuales
 - 1080×1350. Todo pasa por base.css (fuentes locales en /fonts, colores en :root).

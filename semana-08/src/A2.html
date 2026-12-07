@@ -1,0 +1,31 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../plantillas/base.css"><link rel="stylesheet" href="../../plantillas/notas.css">
+<style>
+:root{--red:#A51F2D;--red2:#7E1420;--pine:#1E5B3A}
+.slide{background:var(--red)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,210,77,.22) 2.5px,transparent 2.6px);background-size:40px 40px}
+.note{left:72px;right:72px;top:150px;bottom:230px;transform:rotate(1deg)}
+.note-list{gap:58px;padding-top:50px}
+.note-list li{font-size:47px;line-height:1.25}
+.ck{flex:none;width:54px;height:54px;border-radius:14px;border:5px solid var(--pine);margin-top:2px;position:relative}
+.ck.on:after{content:"";position:absolute;left:12px;top:2px;width:16px;height:30px;border:solid var(--pine);border-width:0 7px 7px 0;transform:rotate(45deg)}
+.note-list b{color:var(--red)}
+.done{opacity:.45;text-decoration:line-through;text-decoration-thickness:3px}
+.scribble{position:absolute;right:90px;bottom:110px;font-size:64px;color:var(--sun);transform:rotate(-3deg)}
+</style></head><body><div class="slide">
+<div class="dots"></div>
+<div class="logo" style="position:absolute;left:72px;top:64px;color:#FFF6E6">Yolos<span style="color:var(--sun)">Cuido</span></div>
+<div class="count" style="color:#FFD9D9">2/4</div>
+<div class="note lines">
+ <div class="note-bar"><span>‹ Notas</span><span>Listo</span></div>
+ <div class="note-date">Bolsa de posada · van 5 de 6</div>
+ <ul class="note-list">
+  <li class="done"><span class="ck on"></span><span>1. Cambio de ropa.</span></li>
+  <li class="done"><span class="ck on"></span><span>2. Toallitas y curitas.</span></li>
+  <li><span class="ck on"></span><span><b>3.</b> Algo para cuando se acaben los dulces: un cuento, colores, un juego <b>sin pantalla</b>.</span></li>
+  <li><span class="ck on"></span><span><b>4.</b> Los teléfonos de los papás y a qué hora regresan, <b>por escrito</b>.</span></li>
+  <li><span class="ck on"></span><span><b>5.</b> Lo que cada niño no puede comer, anotado. No de memoria.</span></li>
+ </ul>
+</div>
+<div class="scribble hand">y la #6 no es un objeto →</div>
+</div></body></html>
